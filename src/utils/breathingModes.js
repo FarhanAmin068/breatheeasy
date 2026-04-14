@@ -1,0 +1,68 @@
+export const BREATHING_MODES = {
+  box: {
+    id: 'box',
+    name: 'Box Breathing',
+    description: 'Equal intervals for inhale, hold, exhale, hold — great for focus and stress reduction.',
+    inhale: 4,
+    hold1: 4,
+    exhale: 4,
+    hold2: 4,
+    color: { primary: '#667eea', secondary: '#764ba2', accent: '#f093fb' },
+    benefit: 'Focus & Calm',
+    icon: '⬜',
+    difficulty: 'Beginner',
+  },
+  breathing478: {
+    id: '478',
+    name: '4-7-8 Breathing',
+    description: 'Inhale 4s, hold 7s, exhale 8s — triggers the parasympathetic nervous system.',
+    inhale: 4,
+    hold1: 7,
+    exhale: 8,
+    hold2: 0,
+    color: { primary: '#4facfe', secondary: '#00f2fe', accent: '#43e97b' },
+    benefit: 'Sleep & Anxiety',
+    icon: '🌙',
+    difficulty: 'Intermediate',
+  },
+  calm: {
+    id: 'calm',
+    name: 'Calm Breathing',
+    description: 'Inhale 4s, exhale 6s — simple and effective for everyday stress relief.',
+    inhale: 4,
+    hold1: 0,
+    exhale: 6,
+    hold2: 0,
+    color: { primary: '#f093fb', secondary: '#f5576c', accent: '#fda085' },
+    benefit: 'Relaxation',
+    icon: '🌊',
+    difficulty: 'Beginner',
+  },
+  resonant: {
+    id: 'resonant',
+    name: 'Resonant Breathing',
+    description: 'Inhale 5s, exhale 5s — optimizes heart rate variability for deep calm.',
+    inhale: 5,
+    hold1: 0,
+    exhale: 5,
+    hold2: 0,
+    color: { primary: '#43e97b', secondary: '#38f9d7', accent: '#4facfe' },
+    benefit: 'Heart Rate',
+    icon: '💚',
+    difficulty: 'Beginner',
+  },
+};
+
+export const PHASE_LABELS = {
+  inhale: 'Inhale',
+  hold1: 'Hold',
+  exhale: 'Exhale',
+  hold2: 'Hold',
+};
+
+export const PHASE_COLORS = {
+  inhale: '#4facfe',
+  hold1: '#f093fb',
+  exhale: '#43e97b',
+  hold2: '#fda085',
+};
